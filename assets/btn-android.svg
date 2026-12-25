@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="260" height="62" viewBox="0 0 260 62" role="img" aria-label="Download Android APK">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#10b981"/>
+    </linearGradient>
+    <linearGradient id="border" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#6ee7b7" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0.2"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="258" height="60" rx="16" fill="#070a13" stroke="url(#border)" stroke-width="1.5"/>
+  <rect x="12" y="12" width="38" height="38" rx="11" fill="url(#bg)"/>
+  <g transform="translate(21,21)" fill="#ffffff">
+    <path d="M14.7 4.2l1.2-2.1a.4.4 0 10-.7-.4l-1.2 2.1a7.4 7.4 0 00-8 0L4.8 1.7a.4.4 0 10-.7.4l1.2 2.1A6.6 6.6 0 002 9.8h16a6.6 6.6 0 00-3.3-5.6zM6.8 7.5a.8.8 0 110-1.6.8.8 0 010 1.6zm6.4 0a.8.8 0 110-1.6.8.8 0 010 1.6z"/>
+    <rect x="2" y="11" width="16" height="6" rx="2.5"/>
+  </g>
+  <text x="62" y="27" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="10" font-weight="700" letter-spacing="1.2" fill="#6ee7b7">DOWNLOAD FOR</text>
+  <text x="62" y="45" font-family="Segoe UI, Inter, Arial, sans-serif" font-size="16" font-weight="800" fill="#ffffff">Android APK</text>
+  <path d="M234 25l6 6-6 6M240 31h-12" stroke="#6ee7b7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" fill="none" transform="rotate(90 234 31)"/>
+</svg>
