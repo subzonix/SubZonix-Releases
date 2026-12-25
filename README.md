@@ -28,11 +28,11 @@
   </p>
 
   <p>
-    <a href="https://github.com/subzonix/SubZonix-Releases/releases/latest/download/SubZonix-Windows-x64.zip">
+    <a href="https://github.com/subzonix/SubZonix-Releases/releases/download/desktop-latest/SubZonix-Windows-x64.zip">
       <img src="./assets/btn-windows-zip.svg" alt="Download SubZonix Windows Portable ZIP" width="250" />
     </a>
     &nbsp;&nbsp;
-    <a href="https://github.com/subzonix/SubZonix-Releases/releases/latest/download/SubZonix-Setup.exe">
+    <a href="https://github.com/subzonix/SubZonix-Releases/releases/download/desktop-latest/SubZonix-Setup.exe">
       <img src="./assets/btn-windows-exe.svg" alt="Download SubZonix Windows Setup EXE" width="250" />
     </a>
   </p>
@@ -57,8 +57,8 @@
 | :--- | :--- | :--- | :--- |
 | **SubZonix Merchant App** | Android 7.0+ | `SubZonix.apk` | `latest` |
 | **SubZonix Customer Hub** | Android 7.0+ | `SubZonix-CustomerHub.apk` | `customer-app-latest` |
-| **SubZonix Desktop (Portable)** | Windows 10 / 11 (64-bit) | `SubZonix-Windows-x64.zip` | `latest` |
-| **SubZonix Desktop (Installer)** | Windows 10 / 11 (64-bit) | `SubZonix-Setup.exe` | `latest` |
+| **SubZonix Desktop (Portable)** | Windows 10 / 11 (64-bit) | `SubZonix-Windows-x64.zip` | `desktop-latest` |
+| **SubZonix Desktop (Installer)** | Windows 10 / 11 (64-bit) | `SubZonix-Setup.exe` | `desktop-latest` |
 | **Whitelabel Customer Hubs** | Android 7.0+ | `<store>-CustomerHub.apk` | `whitelabel-builds` |
 
 ---
